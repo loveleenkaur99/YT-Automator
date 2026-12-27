@@ -190,8 +190,9 @@ _ENV = {
     "GEMINI_API_KEY": ("gemini_api_key", str),
     "PEXELS_API_KEY": ("pexels_api_key", str),
     "PIXABAY_API_KEY": ("pixabay_api_key", str),
-    "CLOUDFLARE_ACCOUNT_ID": ("cloudflare_account_id", str),
-    "CLOUDFLARE_API_TOKEN": ("cloudflare_api_token", str),
+
+    "CLOUDFLARE_ACCOUNT_ID": ("cloudflare_account_id", lambda v: "".join(str(v).split())),
+"CLOUDFLARE_API_TOKEN": ("cloudflare_api_token", lambda v: "".join(str(v).split())),
     "GEMINI_MODELS": ("gemini_models", _list),
     "GEMINI_WRITER_MODELS": ("gemini_writer_models", _list),
     "WIKIMEDIA_CONTACT": ("wikimedia_contact", str),
